@@ -1,13 +1,10 @@
 # Repositorio de Desarrollo Web Full Stack
 
-## 👩‍🎓 Estudiante
+## Estudiante
 Soledad Vásquez Viscarra
 
-## 📚 Semestre
+## Semestre
 1 - 2026
 
-## 📂 Contenido
+## Contenido
 - Prácticas
-- Proyectos
-- Ejercicios
-- Apuntes
